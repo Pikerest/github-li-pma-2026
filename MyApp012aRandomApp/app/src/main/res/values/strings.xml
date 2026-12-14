@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Uhádni číslo</string>
+    <string name="guess_range">Hádej číslo od 1 do 10.</string>
+    <string name="guess">Tvůj tip</string>
+    <string name="check_guess">Zkontrolovat tip</string>
+    <string name="invalid_guess">Zadej číslo od 1 do 10.</string>
+    <string name="guess_higher">Vedle! Zkus větší číslo.</string>
+    <string name="guess_lower">Vedle! Zkus menší číslo.</string>
+    <string name="guess_correct">Správně! Počet pokusů: %1$d</string>
+    <string name="attempts">Počet pokusů: %1$d</string>
+    <string name="choices_title">Losovač možností</string>
+    <string name="choices_hint">Každá možnost na vlastní řádek</string>
+    <string name="options_required">Zadej alespoň dvě různé možnosti.</string>
+    <string name="draw_choice">Vylosovat možnost</string>
+    <string name="draw_result">Vybráno: %1$s</string>
+    <string name="back_to_game">Zpět ke hře</string>
+</resources>

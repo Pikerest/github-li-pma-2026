@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Programátorské vtipy (Retrofit)</string>
+    <string name="joke_placeholder">Klikni na tlačítko pro načtení vtipu.</string>
+    <string name="load_joke">Načíst nový vtip</string>
+    <string name="load_failed">Vtip se nepodařilo načíst. Zkontroluj připojení nebo to zkus znovu.</string>
+    <string name="invalid_response">Server nevrátil platný vtip. Zkus to znovu.</string>
+    <string name="choose_category">Kategorie vtipu</string>
+
+    <string-array name="joke_categories" translatable="false">
+        <item>Programming</item>
+        <item>Pun</item>
+        <item>Misc</item>
+        <item>Any</item>
+    </string-array>
+</resources>

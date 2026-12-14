@@ -1,0 +1,381 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    tools:context=".PrintFragment">
+
+    <LinearLayout style="@style/PackLabeler.Screen">
+
+        <!-- Zařízení a operátor -->
+        <LinearLayout style="@style/PackLabeler.Hero">
+
+            <TextView
+                style="@style/PackLabeler.HeroBrand"
+                android:text="@string/hero_brand" />
+
+            <TextView
+                style="@style/PackLabeler.HeroTitle"
+                android:text="@string/app_name" />
+
+            <TextView
+                style="@style/PackLabeler.HeroSubtitle"
+                android:text="@string/hero_subtitle" />
+
+            <TextView
+                android:id="@+id/tvDevice"
+                style="@style/PackLabeler.HeroRow" />
+
+            <TextView
+                android:id="@+id/tvPrinter"
+                style="@style/PackLabeler.HeroRow" />
+
+            <TextView
+                android:id="@+id/tvOperator"
+                style="@style/PackLabeler.HeroRow" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvStatus"
+            style="@style/PackLabeler.Status" />
+
+        <!-- Krok 1: spárování zařízení -->
+        <LinearLayout
+            android:id="@+id/cardDevice"
+            style="@style/PackLabeler.Card">
+
+            <LinearLayout style="@style/PackLabeler.StepHeader">
+
+                <TextView
+                    style="@style/PackLabeler.StepNumber"
+                    android:text="@string/step_1" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <TextView
+                        style="@style/PackLabeler.StepTitle"
+                        android:text="@string/pair_title" />
+
+                    <TextView
+                        style="@style/PackLabeler.Muted"
+                        android:text="@string/pair_text" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                style="@style/PackLabeler.Field"
+                android:hint="@string/device_code">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etDeviceCode"
+                    style="@style/PackLabeler.FieldText"
+                    android:imeOptions="actionGo"
+                    android:inputType="textCapCharacters|textNoSuggestions" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <Button
+                android:id="@+id/btnPair"
+                style="@style/PackLabeler.MainButton"
+                android:text="@string/pair" />
+        </LinearLayout>
+
+        <!-- Přihlášení operátora -->
+        <LinearLayout
+            android:id="@+id/cardOperator"
+            style="@style/PackLabeler.Card"
+            android:visibility="gone">
+
+            <LinearLayout style="@style/PackLabeler.StepHeader">
+
+                <TextView
+                    style="@style/PackLabeler.StepNumber"
+                    android:text="@string/step_2" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <TextView
+                        style="@style/PackLabeler.StepTitle"
+                        android:text="@string/login_title" />
+
+                    <TextView
+                        style="@style/PackLabeler.Muted"
+                        android:text="@string/login_text" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                style="@style/PackLabeler.Field"
+                android:hint="@string/personal_number">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etOperator"
+                    style="@style/PackLabeler.FieldText"
+                    android:imeOptions="actionGo"
+                    android:inputType="number"
+                    android:maxLength="12" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <LinearLayout style="@style/PackLabeler.Row">
+
+                <Button
+                    android:id="@+id/btnChangeDevice"
+                    style="@style/PackLabeler.SideButton"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:text="@string/change_device" />
+
+                <Button
+                    android:id="@+id/btnLogin"
+                    style="@style/PackLabeler.MainButton"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:text="@string/login" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- WOID / SO -->
+        <LinearLayout
+            android:id="@+id/cardSearch"
+            style="@style/PackLabeler.Card"
+            android:visibility="gone">
+
+            <LinearLayout style="@style/PackLabeler.StepHeader">
+
+                <TextView
+                    style="@style/PackLabeler.StepNumber"
+                    android:text="@string/step_3" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/tvSearchTitle"
+                        style="@style/PackLabeler.StepTitle" />
+
+                    <TextView
+                        style="@style/PackLabeler.Muted"
+                        android:text="@string/search_text" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <com.google.android.material.button.MaterialButtonToggleGroup
+                android:id="@+id/toggleMode"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:selectionRequired="true"
+                app:singleSelection="true">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnWo"
+                    style="@style/PackLabeler.Toggle"
+                    android:text="@string/mode_wo" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnSo"
+                    style="@style/PackLabeler.Toggle"
+                    android:text="@string/mode_so" />
+            </com.google.android.material.button.MaterialButtonToggleGroup>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/tilLookup"
+                style="@style/PackLabeler.Field">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etLookup"
+                    style="@style/PackLabeler.FieldText"
+                    android:imeOptions="actionGo"
+                    android:inputType="number"
+                    android:maxLength="20" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <LinearLayout style="@style/PackLabeler.Row">
+
+                <Button
+                    android:id="@+id/btnChangeOperator"
+                    style="@style/PackLabeler.SideButton"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:text="@string/change_operator" />
+
+                <Button
+                    android:id="@+id/btnFind"
+                    style="@style/PackLabeler.MainButton"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:text="@string/find" />
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/btnLine"
+                style="@style/PackLabeler.SideButton"
+                android:visibility="gone" />
+        </LinearLayout>
+
+        <!-- Najitý WOID -->
+        <LinearLayout
+            android:id="@+id/cardOrder"
+            style="@style/PackLabeler.Card"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/tvOrderTitle"
+                style="@style/PackLabeler.StepTitle" />
+
+            <TextView
+                android:id="@+id/tvOrderTemplate"
+                style="@style/PackLabeler.Muted" />
+
+            <GridLayout
+                android:id="@+id/gridOrderInfo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="-4dp"
+                android:columnCount="2" />
+
+            <LinearLayout
+                android:id="@+id/layoutSales"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:divider="@drawable/space"
+                android:orientation="vertical"
+                android:showDividers="middle">
+
+                <com.google.android.material.textfield.TextInputLayout
+                    style="@style/PackLabeler.Field"
+                    android:hint="@string/lot">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/etLot"
+                        style="@style/PackLabeler.FieldText"
+                        android:inputType="textCapCharacters|textNoSuggestions" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <LinearLayout style="@style/PackLabeler.Row">
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        style="@style/PackLabeler.Field"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:hint="@string/created">
+
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/etCreated"
+                            style="@style/PackLabeler.FieldText"
+                            android:inputType="date"
+                            android:maxLength="10" />
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        style="@style/PackLabeler.Field"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:hint="@string/expires">
+
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/etExpires"
+                            style="@style/PackLabeler.FieldText"
+                            android:inputType="date"
+                            android:maxLength="10" />
+                    </com.google.android.material.textfield.TextInputLayout>
+                </LinearLayout>
+
+                <LinearLayout style="@style/PackLabeler.Row">
+
+                    <Button
+                        android:id="@+id/btnInventory"
+                        style="@style/PackLabeler.SideButton"
+                        android:layout_width="0dp"
+                        android:layout_weight="1" />
+
+                    <Button
+                        android:id="@+id/btnDefaults"
+                        style="@style/PackLabeler.SideButton"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:text="@string/defaults" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Výběr operace -->
+            <Button
+                android:id="@+id/btnOperation"
+                style="@style/PackLabeler.SideButton" />
+
+            <Button
+                android:id="@+id/btnReset"
+                style="@style/PackLabeler.SideButton"
+                android:text="@string/reset" />
+        </LinearLayout>
+
+        <!-- Tisk štítků -->
+        <LinearLayout
+            android:id="@+id/cardPrint"
+            style="@style/PackLabeler.Card"
+            android:visibility="gone">
+
+            <TextView
+                style="@style/PackLabeler.StepTitle"
+                android:text="@string/print_title" />
+
+            <LinearLayout style="@style/PackLabeler.Row">
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/tilPackage"
+                    style="@style/PackLabeler.Field"
+                    android:layout_width="0dp"
+                    android:layout_weight="1">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/etPackage"
+                        style="@style/PackLabeler.FieldText"
+                        android:inputType="numberDecimal"
+                        android:maxLength="12" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/tilCopies"
+                    style="@style/PackLabeler.Field"
+                    android:layout_width="0dp"
+                    android:layout_weight="1">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/etCopies"
+                        style="@style/PackLabeler.FieldText"
+                        android:inputType="number"
+                        android:maxLength="4" />
+                </com.google.android.material.textfield.TextInputLayout>
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/btnPrint"
+                style="@style/PackLabeler.MainButton"
+                android:text="@string/print_button" />
+
+            <Button
+                android:id="@+id/btnMorePrints"
+                style="@style/PackLabeler.SideButton"
+                android:text="@string/more_prints" />
+
+            <TextView
+                android:id="@+id/tvPrintStatus"
+                style="@style/PackLabeler.Status" />
+
+            <!-- Náhled posledního vytištěného štítku -->
+            <com.example.pma_packlabeler.LabelView
+                android:id="@+id/labelPreview"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:visibility="gone" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

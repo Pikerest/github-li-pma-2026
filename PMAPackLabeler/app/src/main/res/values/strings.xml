@@ -1,0 +1,132 @@
+<resources>
+    <string name="app_name" translatable="false">PackLabeler</string>
+    <string name="hero_brand" translatable="false">QNITY SHOPFLOOR</string>
+    <string name="step_1" translatable="false">1</string>
+    <string name="step_2" translatable="false">2</string>
+    <string name="step_3" translatable="false">3</string>
+    <string name="mode_wo" translatable="false">WO</string>
+    <string name="mode_so" translatable="false">SO</string>
+    <string name="work_order" translatable="false">Work Order</string>
+    <string name="sales_order" translatable="false">Sales Order</string>
+    <string name="wo_id" translatable="false">WO ID</string>
+    <string name="so_number" translatable="false">SO</string>
+    <string name="lot" translatable="false">LOT#</string>
+    <string name="quantity_half" translatable="false">½</string>
+    <string name="quantity_quarter" translatable="false">¼</string>
+    <string name="dash" translatable="false">—</string>
+    <string name="operation_item" translatable="false">%1$s - %2$s</string>
+    <string name="order_line" translatable="false">%1$s / %2$d</string>
+
+    <string name="tab_print">Print</string>
+    <string name="tab_history">History</string>
+    <string name="tab_templates">Templates</string>
+
+    <string name="hero_subtitle">Print packaging labels by WO or SO.</string>
+    <string name="hero_device">Device: %1$s · %2$s</string>
+    <string name="hero_printer">Printer: %1$s</string>
+    <string name="hero_operator">Operator: %1$s · %2$s</string>
+    <string name="printer_none">[not assigned]</string>
+
+    <string name="pair_title">Pair device</string>
+    <string name="pair_text">Enter the 7-character device code from the configuration.</string>
+    <string name="device_code">Device code</string>
+    <string name="pair">Pair</string>
+
+    <string name="login_title">Operator login</string>
+    <string name="login_text">Scan or enter your personal number.</string>
+    <string name="personal_number">Personal number</string>
+    <string name="change_device">Change device</string>
+    <string name="login">Log in</string>
+
+    <string name="search_text">Find the order you are printing labels for.</string>
+    <string name="change_operator">Change operator</string>
+    <string name="find">Search</string>
+    <string name="so_line">SO line</string>
+    <string name="so_line_value">SO line: %1$s</string>
+    <string name="so_line_item">Line %1$d – %2$s</string>
+    <string name="choose">choose…</string>
+
+    <string name="template_value">Template %1$s</string>
+    <string name="info_part">Part</string>
+    <string name="info_expires">Expiry</string>
+    <string name="info_description">Description</string>
+    <string name="info_customer">Customer</string>
+    <string name="info_ship_to">Ship to</string>
+    <string name="info_customer_part">Customer part</string>
+    <string name="info_revision">Revision</string>
+    <string name="created">Created</string>
+    <string name="expires">Expiry</string>
+    <string name="from_inventory">From stock (%1$d)</string>
+    <string name="defaults">Default</string>
+    <string name="operation">Operation</string>
+    <string name="operation_value">Operation: %1$s</string>
+    <string name="reset">Reset</string>
+
+    <string name="print_title">Print</string>
+    <string name="quantity">Quantity</string>
+    <string name="package_size">Package size</string>
+    <string name="copies_max">Labels (max %1$d)</string>
+    <string name="print_button">PRINT</string>
+    <string name="more_prints">More prints</string>
+    <string name="print">Print</string>
+
+    <string name="inventory_title">Stock %1$s</string>
+    <string name="inventory_empty">There is no stock for this part.</string>
+    <string name="inventory_item">%1$s\n%2$s/%3$s · %4$s pcs · exp %5$s · %6$s</string>
+    <string name="no_lot">no lot</string>
+
+    <string name="in_operation_title">In-process label</string>
+    <string name="quantity_full">Full</string>
+    <string name="quantity_custom">Custom</string>
+    <string name="custom_quantity">Custom quantity</string>
+    <string name="in_operation_info">Package %1$s · operation %2$s · labels %3$s</string>
+
+    <string name="empty_history">Nothing has been printed yet.</string>
+    <string name="print_detail">%1$s · device %2$s · operator %3$s</string>
+    <string name="empty_templates">There are no templates yet.</string>
+    <string name="template_detail">%1$d characters</string>
+    <string name="new_template">New template</string>
+    <string name="edit_template">Edit template</string>
+    <string name="template_name">Name</string>
+    <string name="template_content">ZPL code</string>
+
+    <string name="close">Close</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="delete_confirm">Do you really want to delete %1$s?</string>
+
+    <string name="msg_device_length">The device code must have exactly 7 characters.</string>
+    <string name="msg_device_not_found">The device code was not found in the configuration.</string>
+    <string name="msg_paired">Device %1$s paired.</string>
+    <string name="msg_login_failed">User login failed.</string>
+    <string name="msg_logged_in">Logged in: %1$s.</string>
+    <string name="msg_so_required">SO is required.</string>
+    <string name="msg_wo_required">WOID is required.</string>
+    <string name="msg_so_not_found">The SO was not found or has no lines.</string>
+    <string name="msg_wo_not_found">The WOID was not found.</string>
+    <string name="msg_line_no_part">The selected SO line has no part.</string>
+    <string name="msg_part_missing">Part %1$s has no master data.</string>
+    <string name="msg_find_first">Search for an order first.</string>
+    <string name="msg_quantity_invalid">Quantity must be a number of 0 or more.</string>
+    <string name="msg_lot_required">LOT# is required.</string>
+    <string name="msg_created_invalid">The creation date is not valid (YYYY-MM-DD).</string>
+    <string name="msg_expires_invalid">The expiry date is not valid (YYYY-MM-DD).</string>
+    <string name="msg_so_missing">The SO was not found.</string>
+    <string name="msg_package_invalid">Package size must be a whole number greater than 0.</string>
+    <string name="msg_custom_invalid">Custom quantity must be a number greater than 0.</string>
+    <string name="msg_no_package_size">The part has no package size. Use Custom.</string>
+    <string name="msg_not_paired">The device is not paired.</string>
+    <string name="msg_not_logged_in">The operator is not logged in.</string>
+    <string name="msg_copies_invalid">Enter a label count of 1–%1$d.</string>
+    <string name="msg_cooldown">The next print is possible in %1$d s.</string>
+    <string name="msg_template_missing">Template %1$s was not found.</string>
+    <string name="msg_label_counter">The LabelID counter is missing in the Setting table.</string>
+    <string name="msg_saved_no_printer">%1$d× %2$s saved to history, the device has no printer.</string>
+    <string name="msg_printed">%1$d× %2$s sent to %3$s at %4$s.</string>
+    <string name="msg_printer_failed">Direct printing to %1$s failed: %2$s</string>
+    <string name="msg_template_name_required">The template name is required.</string>
+    <string name="msg_template_exists">Template %1$s already exists.</string>
+    <string name="msg_template_saved">Template %1$s saved.</string>
+    <string name="msg_template_deleted">Template %1$s deleted.</string>
+</resources>

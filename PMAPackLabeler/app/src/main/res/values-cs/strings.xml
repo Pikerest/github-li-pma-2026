@@ -1,0 +1,114 @@
+<resources>
+    <string name="tab_print">Tisk</string>
+    <string name="tab_history">Historie</string>
+    <string name="tab_templates">Šablony</string>
+
+    <string name="hero_subtitle">Tisk štítků na balení podle WO nebo SO.</string>
+    <string name="hero_device">Zařízení: %1$s · %2$s</string>
+    <string name="hero_printer">Tiskárna: %1$s</string>
+    <string name="hero_operator">Operátor: %1$s · %2$s</string>
+    <string name="printer_none">[nepřiřazena]</string>
+
+    <string name="pair_title">Spárovat zařízení</string>
+    <string name="pair_text">Zadejte 7místný kód zařízení z konfigurace.</string>
+    <string name="device_code">Kód zařízení</string>
+    <string name="pair">Spárovat</string>
+
+    <string name="login_title">Přihlášení operátora</string>
+    <string name="login_text">Naskenujte nebo zadejte osobní číslo.</string>
+    <string name="personal_number">Osobní číslo</string>
+    <string name="change_device">Změnit zařízení</string>
+    <string name="login">Přihlásit</string>
+
+    <string name="search_text">Vyhledejte zakázku, ke které tisknete štítky.</string>
+    <string name="change_operator">Změnit operátora</string>
+    <string name="find">Hledat</string>
+    <string name="so_line">Řádek SO</string>
+    <string name="so_line_value">Řádek SO: %1$s</string>
+    <string name="so_line_item">Řádek %1$d – %2$s</string>
+    <string name="choose">vyberte…</string>
+
+    <string name="template_value">Šablona %1$s</string>
+    <string name="info_part">Díl</string>
+    <string name="info_expires">Expirace</string>
+    <string name="info_description">Popis</string>
+    <string name="info_customer">Zákazník</string>
+    <string name="info_ship_to">Ship To</string>
+    <string name="info_customer_part">Zákaznický díl</string>
+    <string name="info_revision">Revize</string>
+    <string name="created">Vytvořeno</string>
+    <string name="expires">Expirace</string>
+    <string name="from_inventory">Ze zásob (%1$d)</string>
+    <string name="defaults">Výchozí</string>
+    <string name="operation">Operace</string>
+    <string name="operation_value">Operace: %1$s</string>
+    <string name="reset">Reset</string>
+
+    <string name="print_title">Tisk</string>
+    <string name="quantity">Množství</string>
+    <string name="package_size">Velikost balení</string>
+    <string name="copies_max">Štítků (max %1$d)</string>
+    <string name="print_button">TISK</string>
+    <string name="more_prints">Další tisky</string>
+    <string name="print">Tisk</string>
+
+    <string name="inventory_title">Zásoby %1$s</string>
+    <string name="inventory_empty">Pro díl nejsou žádné zásoby.</string>
+    <string name="inventory_item">%1$s\n%2$s/%3$s · %4$s ks · exp %5$s · %6$s</string>
+    <string name="no_lot">bez lotu</string>
+
+    <string name="in_operation_title">Mezioperační štítek</string>
+    <string name="quantity_full">Celé</string>
+    <string name="quantity_custom">Vlastní</string>
+    <string name="custom_quantity">Vlastní množství</string>
+    <string name="in_operation_info">Balení %1$s · operace %2$s · štítků %3$s</string>
+
+    <string name="empty_history">Zatím se nic netisklo.</string>
+    <string name="print_detail">%1$s · zařízení %2$s · operátor %3$s</string>
+    <string name="empty_templates">Zatím tu nejsou žádné šablony.</string>
+    <string name="template_detail">%1$d znaků</string>
+    <string name="new_template">Nová šablona</string>
+    <string name="edit_template">Upravit šablonu</string>
+    <string name="template_name">Název</string>
+    <string name="template_content">ZPL kód</string>
+
+    <string name="close">Zavřít</string>
+    <string name="cancel">Zrušit</string>
+    <string name="save">Uložit</string>
+    <string name="delete">Smazat</string>
+    <string name="delete_confirm">Opravdu smazat %1$s?</string>
+
+    <string name="msg_device_length">Kód zařízení musí mít přesně 7 znaků.</string>
+    <string name="msg_device_not_found">Kód zařízení nebyl nalezen v konfiguraci.</string>
+    <string name="msg_paired">Zařízení %1$s spárováno.</string>
+    <string name="msg_login_failed">Chyba přihlášení uživatele.</string>
+    <string name="msg_logged_in">Přihlášen: %1$s.</string>
+    <string name="msg_so_required">SO je povinné.</string>
+    <string name="msg_wo_required">WOID je povinné.</string>
+    <string name="msg_so_not_found">Zadané SO nebylo nalezeno nebo nemá žádné řádky.</string>
+    <string name="msg_wo_not_found">Zadaný WOID nebyl nalezen.</string>
+    <string name="msg_line_no_part">Vybraný řádek SO nemá vyplněný díl.</string>
+    <string name="msg_part_missing">Díl %1$s nemá kmenová data.</string>
+    <string name="msg_find_first">Nejprve vyhledejte zakázku.</string>
+    <string name="msg_quantity_invalid">Množství musí být číslo 0 nebo vyšší.</string>
+    <string name="msg_lot_required">LOT# je povinné.</string>
+    <string name="msg_created_invalid">Datum vytvoření není platné (RRRR-MM-DD).</string>
+    <string name="msg_expires_invalid">Datum expirace není platné (RRRR-MM-DD).</string>
+    <string name="msg_so_missing">SO nebylo nalezeno.</string>
+    <string name="msg_package_invalid">Velikost balení musí být celé číslo větší než 0.</string>
+    <string name="msg_custom_invalid">Vlastní množství musí být číslo větší než 0.</string>
+    <string name="msg_no_package_size">Díl nemá velikost balení. Použijte volbu Vlastní.</string>
+    <string name="msg_not_paired">Zařízení není spárováno.</string>
+    <string name="msg_not_logged_in">Operátor není přihlášen.</string>
+    <string name="msg_copies_invalid">Zadejte počet štítků 1–%1$d.</string>
+    <string name="msg_cooldown">Další tisk je možný za %1$d s.</string>
+    <string name="msg_template_missing">Šablona %1$s nebyla nalezena.</string>
+    <string name="msg_label_counter">Čítač LabelID chybí v tabulce Setting.</string>
+    <string name="msg_saved_no_printer">%1$d× %2$s uloženo do historie, zařízení nemá tiskárnu.</string>
+    <string name="msg_printed">%1$d× %2$s odesláno na %3$s v %4$s.</string>
+    <string name="msg_printer_failed">Přímý tisk na %1$s selhal: %2$s</string>
+    <string name="msg_template_name_required">Název šablony je povinný.</string>
+    <string name="msg_template_exists">Šablona %1$s už existuje.</string>
+    <string name="msg_template_saved">Šablona %1$s uložena.</string>
+    <string name="msg_template_deleted">Šablona %1$s smazána.</string>
+</resources>

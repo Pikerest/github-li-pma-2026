@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#FFC7FF00</color>
+    <color name="on_primary">#FF050505</color>
+    <color name="selected">#FF29320F</color>
+    <color name="paper">#FF0E100E</color>
+    <color name="surface">#FF171A17</color>
+    <color name="raised">#FF212521</color>
+    <color name="ink">#FFE8EBE5</color>
+    <color name="muted">#FF9CA498</color>
+    <color name="line">#FF333933</color>
+    <color name="outline">#FF4A514A</color>
+    <color name="ok_bg">#FF1C3319</color>
+    <color name="ok_text">#FF8FD97F</color>
+    <color name="error_bg">#FF3A1B21</color>
+    <color name="error_text">#FFFF8D99</color>
+    <color name="error">#FFFF7686</color>
+</resources>

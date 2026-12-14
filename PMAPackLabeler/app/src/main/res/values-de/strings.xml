@@ -1,0 +1,114 @@
+<resources>
+    <string name="tab_print">Drucken</string>
+    <string name="tab_history">Verlauf</string>
+    <string name="tab_templates">Vorlagen</string>
+
+    <string name="hero_subtitle">Etikettendruck für Verpackungen nach WO oder SO.</string>
+    <string name="hero_device">Gerät: %1$s · %2$s</string>
+    <string name="hero_printer">Drucker: %1$s</string>
+    <string name="hero_operator">Bediener: %1$s · %2$s</string>
+    <string name="printer_none">[nicht zugewiesen]</string>
+
+    <string name="pair_title">Gerät koppeln</string>
+    <string name="pair_text">Geben Sie den 7-stelligen Gerätecode aus der Konfiguration ein.</string>
+    <string name="device_code">Gerätecode</string>
+    <string name="pair">Koppeln</string>
+
+    <string name="login_title">Bedieneranmeldung</string>
+    <string name="login_text">Personalnummer scannen oder eingeben.</string>
+    <string name="personal_number">Personalnummer</string>
+    <string name="change_device">Gerät wechseln</string>
+    <string name="login">Anmelden</string>
+
+    <string name="search_text">Suchen Sie den Auftrag, für den Sie Etiketten drucken.</string>
+    <string name="change_operator">Abmelden</string>
+    <string name="find">Suchen</string>
+    <string name="so_line">SO-Position</string>
+    <string name="so_line_value">SO-Position: %1$s</string>
+    <string name="so_line_item">Position %1$d – %2$s</string>
+    <string name="choose">auswählen…</string>
+
+    <string name="template_value">Vorlage %1$s</string>
+    <string name="info_part">Teil</string>
+    <string name="info_expires">Ablauf</string>
+    <string name="info_description">Beschreibung</string>
+    <string name="info_customer">Kunde</string>
+    <string name="info_ship_to">Lieferadresse</string>
+    <string name="info_customer_part">Kundenteil</string>
+    <string name="info_revision">Revision</string>
+    <string name="created">Erstellt</string>
+    <string name="expires">Ablauf</string>
+    <string name="from_inventory">Aus Bestand (%1$d)</string>
+    <string name="defaults">Standard</string>
+    <string name="operation">Arbeitsgang</string>
+    <string name="operation_value">Arbeitsgang: %1$s</string>
+    <string name="reset">Zurücksetzen</string>
+
+    <string name="print_title">Druck</string>
+    <string name="quantity">Menge</string>
+    <string name="package_size">Packungsgröße</string>
+    <string name="copies_max">Etiketten (max. %1$d)</string>
+    <string name="print_button">DRUCKEN</string>
+    <string name="more_prints">Weitere Drucke</string>
+    <string name="print">Drucken</string>
+
+    <string name="inventory_title">Bestand %1$s</string>
+    <string name="inventory_empty">Für dieses Teil gibt es keinen Bestand.</string>
+    <string name="inventory_item">%1$s\n%2$s/%3$s · %4$s Stk. · Ablauf %5$s · %6$s</string>
+    <string name="no_lot">ohne Los</string>
+
+    <string name="in_operation_title">Zwischenetikett</string>
+    <string name="quantity_full">Voll</string>
+    <string name="quantity_custom">Eigene</string>
+    <string name="custom_quantity">Eigene Menge</string>
+    <string name="in_operation_info">Packung %1$s · Arbeitsgang %2$s · Etiketten %3$s</string>
+
+    <string name="empty_history">Es wurde noch nichts gedruckt.</string>
+    <string name="print_detail">%1$s · Gerät %2$s · Bediener %3$s</string>
+    <string name="empty_templates">Es gibt noch keine Vorlagen.</string>
+    <string name="template_detail">%1$d Zeichen</string>
+    <string name="new_template">Neue Vorlage</string>
+    <string name="edit_template">Vorlage bearbeiten</string>
+    <string name="template_name">Name</string>
+    <string name="template_content">ZPL-Code</string>
+
+    <string name="close">Schließen</string>
+    <string name="cancel">Abbrechen</string>
+    <string name="save">Speichern</string>
+    <string name="delete">Löschen</string>
+    <string name="delete_confirm">%1$s wirklich löschen?</string>
+
+    <string name="msg_device_length">Der Gerätecode muss genau 7 Zeichen haben.</string>
+    <string name="msg_device_not_found">Der Gerätecode wurde in der Konfiguration nicht gefunden.</string>
+    <string name="msg_paired">Gerät %1$s gekoppelt.</string>
+    <string name="msg_login_failed">Benutzeranmeldung fehlgeschlagen.</string>
+    <string name="msg_logged_in">Angemeldet: %1$s.</string>
+    <string name="msg_so_required">SO ist erforderlich.</string>
+    <string name="msg_wo_required">WOID ist erforderlich.</string>
+    <string name="msg_so_not_found">Der SO wurde nicht gefunden oder hat keine Positionen.</string>
+    <string name="msg_wo_not_found">Die WOID wurde nicht gefunden.</string>
+    <string name="msg_line_no_part">Die gewählte SO-Position hat kein Teil.</string>
+    <string name="msg_part_missing">Teil %1$s hat keine Stammdaten.</string>
+    <string name="msg_find_first">Suchen Sie zuerst einen Auftrag.</string>
+    <string name="msg_quantity_invalid">Die Menge muss eine Zahl ab 0 sein.</string>
+    <string name="msg_lot_required">LOT# ist erforderlich.</string>
+    <string name="msg_created_invalid">Das Erstellungsdatum ist ungültig (JJJJ-MM-TT).</string>
+    <string name="msg_expires_invalid">Das Ablaufdatum ist ungültig (JJJJ-MM-TT).</string>
+    <string name="msg_so_missing">Der SO wurde nicht gefunden.</string>
+    <string name="msg_package_invalid">Die Packungsgröße muss eine ganze Zahl größer als 0 sein.</string>
+    <string name="msg_custom_invalid">Die eigene Menge muss eine Zahl größer als 0 sein.</string>
+    <string name="msg_no_package_size">Das Teil hat keine Packungsgröße. Verwenden Sie Eigene.</string>
+    <string name="msg_not_paired">Das Gerät ist nicht gekoppelt.</string>
+    <string name="msg_not_logged_in">Der Bediener ist nicht angemeldet.</string>
+    <string name="msg_copies_invalid">Geben Sie eine Etikettenanzahl von 1–%1$d ein.</string>
+    <string name="msg_cooldown">Der nächste Druck ist in %1$d s möglich.</string>
+    <string name="msg_template_missing">Vorlage %1$s wurde nicht gefunden.</string>
+    <string name="msg_label_counter">Der LabelID-Zähler fehlt in der Tabelle Setting.</string>
+    <string name="msg_saved_no_printer">%1$d× %2$s im Verlauf gespeichert, das Gerät hat keinen Drucker.</string>
+    <string name="msg_printed">%1$d× %2$s an %3$s um %4$s gesendet.</string>
+    <string name="msg_printer_failed">Direktdruck an %1$s fehlgeschlagen: %2$s</string>
+    <string name="msg_template_name_required">Der Vorlagenname ist erforderlich.</string>
+    <string name="msg_template_exists">Vorlage %1$s existiert bereits.</string>
+    <string name="msg_template_saved">Vorlage %1$s gespeichert.</string>
+    <string name="msg_template_deleted">Vorlage %1$s gelöscht.</string>
+</resources>

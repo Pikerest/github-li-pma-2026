@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Ukázka navigace</string>
+    <string name="nav_home">Domů</string>
+    <string name="nav_profile">Profil</string>
+    <string name="nav_settings">Nastavení</string>
+    <string name="nav_about">O aplikaci</string>
+</resources>

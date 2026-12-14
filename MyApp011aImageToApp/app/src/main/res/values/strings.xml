@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Obrázek z galerie</string>
+    <string name="selected_image">Vybraný obrázek</string>
+    <string name="no_image">Zatím není vybraný žádný obrázek.</string>
+    <string name="loading_image">Načítám obrázek…</string>
+    <string name="image_failed">Obrázek se nepodařilo načíst.</string>
+    <string name="pick_image">Vybrat obrázek</string>
+    <string name="rotate_image">Otočit o 90°</string>
+</resources>

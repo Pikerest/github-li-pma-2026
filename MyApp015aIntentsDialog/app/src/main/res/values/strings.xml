@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Rychlé akce</string>
+    <string name="open_web">Otevřít web</string>
+    <string name="dial_contact">Vytočit číslo</string>
+    <string name="message_hint">Napiš zprávu ke sdílení</string>
+    <string name="share_message">Sdílet text</string>
+    <string name="confirm_web_title">Otevřít prohlížeč?</string>
+    <string name="confirm_web_message">Opravdu chcete opustit aplikaci a přejít na web Android Developers?</string>
+    <string name="yes">Ano</string>
+    <string name="cancel">Zrušit</string>
+    <string name="choose_contact">Komu chceš zavolat?</string>
+    <string name="empty_message_title">Prázdná zpráva</string>
+    <string name="empty_message">Nejdřív napiš text, který chceš sdílet.</string>
+    <string name="no_app">Pro tuto akci není k dispozici žádná aplikace.</string>
+
+    <string-array name="contact_names">
+        <item>Tísňová linka (112)</item>
+        <item>Informace (1188)</item>
+        <item>Testovací číslo (+420 123 456 789)</item>
+    </string-array>
+</resources>

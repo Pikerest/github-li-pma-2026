@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Společný layout -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    style="@style/PackLabeler.Screen"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:id="@+id/tvTitle"
+        style="@style/PackLabeler.ScreenTitle" />
+
+    <TextView
+        android:id="@+id/tvStatus"
+        style="@style/PackLabeler.Status" />
+
+    <Button
+        android:id="@+id/btnAdd"
+        style="@style/PackLabeler.MainButton"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/tvEmpty"
+        style="@style/PackLabeler.Muted"
+        android:visibility="gone" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvItems"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
+</LinearLayout>

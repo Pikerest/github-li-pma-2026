@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">Running Tree</string>
+    <string name="start_play">Hrát</string>
+    <string name="start_best">Nejdelší útěk: %1$s</string>
+    <string name="start_no_record">Zatím žádný rekord.</string>
+    <string name="start_controls">Táhni prstem do stran. Každým nárazem se Pepa přiblíží.</string>
+    <string name="game_screen">Útěk lesem</string>
+    <string name="game_board_description">Les. Tažením doleva a doprava řídíš stromek.</string>
+    <string name="game_time_initial">Čas 0,00 s</string>
+    <string name="game_time">Čas %1$s</string>
+    <string name="game_ready">Dotkni se lesa a táhni prstem.</string>
+    <string name="game_running">Pepa je v patách</string>
+    <string name="game_hit_tree">Smrk tě sejmul větví.</string>
+    <string name="game_hit_stump">Pařez ti podrazil nohy.</string>
+    <string name="game_hit_snow">Sněhová koule přímo do ozdob.</string>
+    <string name="game_pressure">Jak blízko je dřevorubec</string>
+    <string name="game_menu">Menu</string>
+    <string name="result_screen">Výsledek</string>
+    <string name="result_caught">Pepa má stromek.</string>
+    <string name="result_caught_detail">Pepova kočka už tě vyhlíží zpod gauče.</string>
+    <string name="result_time">Přežil jsi %1$s</string>
+    <string name="result_saving">Ukládám čas…</string>
+    <string name="result_save_error">Čas se nepodařilo uložit.</string>
+    <string name="result_retry">Hrát znovu</string>
+    <string name="result_home">Hlavní menu</string>
+    <string name="leaderboard_title">Nejdelší útěky</string>
+    <string name="leaderboard_empty">Tady se objeví pět nejdelších pokusů.</string>
+    <string name="score_entry">%1$d.  %2$s</string>
+    <string name="leaderboard_load_error">Časy se nepodařilo načíst.</string>
+</resources>

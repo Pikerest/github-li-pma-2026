@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Sdílené úkoly</string>
+    <string name="task_title">Název úkolu</string>
+    <string name="priority">Priorita</string>
+    <string name="priority_low">Nízká</string>
+    <string name="priority_normal">Běžná</string>
+    <string name="priority_high">Vysoká</string>
+    <string name="task_priority">Priorita: %1$s</string>
+    <string name="add_task">Přidat úkol</string>
+    <string name="delete_task">Smazat</string>
+    <string name="empty_tasks">Zatím tu nejsou žádné úkoly.</string>
+    <string name="loading_tasks">Načítám úkoly…</string>
+    <string name="load_failed">Úkoly se nepodařilo načíst. Zkontroluj připojení a nastavení Firestore.</string>
+    <string name="write_failed">Změnu se nepodařilo uložit.</string>
+    <string name="title_required">Zadej název úkolu.</string>
+    <string name="task_notifications">Oznámení o úkolech</string>
+    <string name="task_completed">Úkol dokončen</string>
+    <string name="task_completed_message">Úkol „%1$s“ byl označen jako hotový.</string>
+</resources>
